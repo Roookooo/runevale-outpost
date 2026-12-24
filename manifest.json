@@ -1,0 +1,9 @@
+{
+  "name": "Runevale: Outpost & Delves",
+  "short_name": "Runevale",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0d13",
+  "theme_color": "#0a0d13"
+}
